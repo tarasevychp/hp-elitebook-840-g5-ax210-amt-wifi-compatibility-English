@@ -1,0 +1,17 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Do not publish private dumps, binaries, or secrets in this documentation repo.
+*.bin
+*.rom
+*.fd
+*.cap
+*.dump
+*.key
+*.pem
+*.pfx
+*.p12
+*.rdp
