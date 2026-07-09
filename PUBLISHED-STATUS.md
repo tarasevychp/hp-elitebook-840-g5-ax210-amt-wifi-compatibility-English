@@ -18,6 +18,12 @@ Ukrainian edition:
 https://github.com/tarasevychp/hp-elitebook-840-g5-ax210-amt-wifi-compatibility-Ukrainian
 ```
 
+Language-split publication commit:
+
+```text
+474e98b Publish English compatibility case study
+```
+
 Original content history before the language split:
 
 ```text
