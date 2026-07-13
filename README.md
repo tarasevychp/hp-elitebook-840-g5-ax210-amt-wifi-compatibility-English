@@ -2,7 +2,7 @@
 
 Language edition: English
 
-Ukrainian edition: https://github.com/tarasevychp/hp-elitebook-840-g5-ax210-amt-wifi-compatibility-Ukrainian
+Ukrainian edition: https://github.com/Tarasevych/hp-elitebook-840-g5-ax210-amt-wifi-compatibility-Ukrainian
 
 This repository documents a practical compatibility investigation: an HP EliteBook 840 G5 was upgraded from a platform-era Intel vPro WLAN module class to an Intel Wi-Fi 6E AX210. The operating system accepted the upgrade, but Intel ME/AMT did not expose AX210 as an out-of-band Wi-Fi device.
 

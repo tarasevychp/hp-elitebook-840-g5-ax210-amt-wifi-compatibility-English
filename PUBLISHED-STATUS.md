@@ -7,7 +7,7 @@ Status: `PUBLISHED_PUBLIC_GITHUB_REPOSITORY`
 Repository:
 
 ```text
-https://github.com/tarasevychp/hp-elitebook-840-g5-ax210-amt-wifi-compatibility-English
+https://github.com/Tarasevych/hp-elitebook-840-g5-ax210-amt-wifi-compatibility-English
 ```
 
 This repository is the English language edition of the case study.
@@ -15,7 +15,7 @@ This repository is the English language edition of the case study.
 Ukrainian edition:
 
 ```text
-https://github.com/tarasevychp/hp-elitebook-840-g5-ax210-amt-wifi-compatibility-Ukrainian
+https://github.com/Tarasevych/hp-elitebook-840-g5-ax210-amt-wifi-compatibility-Ukrainian
 ```
 
 Language-split publication commit:
@@ -122,7 +122,7 @@ Project closure and AI-assisted repair review commit:
 
 Verification:
 
-- GitHub CLI authenticated as `tarasevychp`.
+- Repository ownership verified as `Tarasevych`.
 - Repository was created as public.
 - `main` was pushed to `origin`.
 - GitHub connector verified repository metadata.

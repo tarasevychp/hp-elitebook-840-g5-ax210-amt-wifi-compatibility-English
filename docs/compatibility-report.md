@@ -2,7 +2,7 @@
 
 Language edition: English
 
-Ukrainian edition: https://github.com/tarasevychp/hp-elitebook-840-g5-ax210-amt-wifi-compatibility-Ukrainian
+Ukrainian edition: https://github.com/Tarasevych/hp-elitebook-840-g5-ax210-amt-wifi-compatibility-Ukrainian
 
 Status: `TECHNICAL_COMPATIBILITY_CASE_STUDY`
 
